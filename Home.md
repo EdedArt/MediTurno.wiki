@@ -3,7 +3,7 @@
 **Versión**: 1.0  
 **Preparado por**: *Edgar Mauricio Arteaga Realpe*  
 **Organización**: *Centro Médico Virtual*  
-**Fecha de creación**: 28 de abril de 2025
+**Fecha de creación**: 18 de mayo de 2026
 
 ---
 
@@ -31,9 +31,6 @@ Facilitar la gestión integral de citas médicas, mejorando la eficiencia del se
 
 - Requisitos Funcionales y No Funcionales
 [Requisitos Funcionales (No).docx](https://github.com/user-attachments/files/19946102/Requisitos.Funcionales.No.docx)
-
-- Plantilla SRS IEEE
-[Plantilla_SRS_Espanol_Completa.pdf](https://github.com/user-attachments/files/19946107/Plantilla_SRS_Espanol_Completa.pdf)
 
 ---
 
